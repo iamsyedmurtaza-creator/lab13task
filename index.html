@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TasteHub is a sample restaurant website created for ICT Lab 13.">
+    <title>TasteHub | Good Food, Good Mood</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS: style used only by this page -->
+    <style>
+        #specialMessage {
+            background-color: #fff1db;
+            border-left: 4px solid #e98247;
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#home" aria-label="TasteHub home">Taste<span>Hub</span><span class="logo-dot">.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="header-cta" href="#menu">Explore Menu</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">WELCOME TO TASTEHUB</p>
+                    <h1>Good food.<br><span style="color: #d35c30;">Good mood.</span></h1>
+                    <!-- Inline CSS: the heading accent uses one inline style -->
+                    <p class="hero-text">Fresh ingredients, comforting favorites, and a little extra joy in every bite. Find your next favorite meal with us.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#menu">See Our Menu</a>
+                        <button class="button button-secondary" type="button" id="specialBtn">Today's Pick</button>
+                    </div>
+                    <div id="specialMessage" hidden role="status">Today's pick: Creamy Alfredo Pasta — a cozy, cheesy favorite!</div>
+                    <p class="hero-footnote">Simple ingredients. Big flavors.</p>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrap">
+                        <img src="assets/images/featured-bowl.svg" alt="Illustration of a colorful meal with vegetables and pasta">
+                    </div>
+                    <div class="hero-sticker">Made with<br><strong>care & flavor</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section section-space" id="menu">
+            <div class="container">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">OUR FAVORITES</p>
+                        <h2>Something delicious<br>for everyone.</h2>
+                    </div>
+                    <p>From hearty comfort food to lighter bites, there's always something worth coming back for.</p>
+                </div>
+                <div class="menu-grid">
+                    <article class="food-card">
+                        <div class="food-image food-image-pasta" aria-label="Pasta dish illustration"><span aria-hidden="true">🍝</span></div>
+                        <div class="food-info"><div class="food-title-row"><h3>Creamy Alfredo Pasta</h3><span>Rs. 1,250</span></div><p>Pasta tossed in rich, creamy sauce with a hint of herbs.</p><span class="food-tag">Customer favorite</span></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-image-burger" aria-label="Burger illustration"><span aria-hidden="true">🍔</span></div>
+                        <div class="food-info"><div class="food-title-row"><h3>Classic House Burger</h3><span>Rs. 990</span></div><p>A juicy patty, crisp lettuce, and our signature house sauce.</p><span class="food-tag">Hearty choice</span></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-image-salad" aria-label="Salad illustration"><span aria-hidden="true">🥗</span></div>
+                        <div class="food-info"><div class="food-title-row"><h3>Fresh Garden Salad</h3><span>Rs. 750</span></div><p>Colorful greens and crunchy vegetables with a light dressing.</p><span class="food-tag">Fresh & light</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section section-space" id="about">
+            <div class="container about-grid">
+                <div class="about-art"><span aria-hidden="true">🍽️</span><div class="about-art-label">Fresh food,<br>happy moments.</div></div>
+                <div class="about-content">
+                    <p class="eyebrow">OUR STORY</p>
+                    <h2>Food tastes better<br>when it's shared.</h2>
+                    <p>TasteHub is all about making everyday meals feel special. We believe in warm hospitality, familiar flavors, and quality ingredients.</p>
+                    <p>Whether you're grabbing a quick lunch or spending time with friends, we want every visit to feel welcoming.</p>
+                    <a class="text-link" href="#contact">Say hello <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-space" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <p class="eyebrow">GET IN TOUCH</p>
+                    <h2>We'd love to<br>hear from you.</h2>
+                    <p>Have a question about our menu? Send a message using the form.</p>
+                    <div class="contact-details"><p><strong>Email</strong><br>hello@tastehub.example</p><p><strong>Location</strong><br>Your city, Pakistan</p></div>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                    <button class="button button-primary submit-button" type="submit">Send Message</button>
+                    <p id="formResponse" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><span class="logo footer-logo">Taste<span>Hub</span><span class="logo-dot">.</span></span><p>Good food. Good mood.</p><p>© 2026 TasteHub</p></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

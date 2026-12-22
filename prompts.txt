@@ -1,0 +1,28 @@
+ICT LAB 13 - AI CONTENT PROMPTS
+Selected project: Restaurant Menu & Information Portal
+Brand: TasteHub (fictional restaurant created for coursework)
+
+PROMPT 1 - BRAND IDENTITY
+"Suggest a short, friendly restaurant name and a memorable tagline for a student
+website. The tone should be welcoming, informal, and suitable for a cafe."
+Selected brand: TasteHub
+Selected tagline: Good food. Good mood.
+
+PROMPT 2 - SECTION HEADINGS AND BODY CONTENT
+"Write short, clear headlines and simple introductory text for the homepage,
+menu section, about section, and contact section of a fictional restaurant
+website. Keep the language readable for a general audience."
+
+PROMPT 3 - MENU / PRODUCT DESCRIPTIONS
+"Write one-sentence menu descriptions for Creamy Alfredo Pasta, Classic House
+Burger, and Fresh Garden Salad. Avoid nutrition or other unsupported claims.
+Use simple words."
+
+PROMPT 4 - CONTACT DETAILS
+"Provide safe placeholder contact details for a fictional restaurant used in
+a university HTML/CSS/JavaScript assignment. Use an .example email domain
+and do not invent a real street address or phone number."
+
+NOTE
+AI-assisted draft text was reviewed and edited for the finished project.
+Prices are illustrative only; the restaurant and menu are fictional.
